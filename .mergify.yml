@@ -122,3 +122,6 @@ pull_request_rules:
       close:
         message: >
           This Runway PR was closed after being inactive for 2 days
+scopes:
+  source:
+    files: {}
